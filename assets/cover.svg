@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration of a molecular collision on a potential energy surface">
+  <defs>
+    <radialGradient id="slate" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#a9b5c1"/><stop offset="1" stop-color="#6d7c8b"/>
+    </radialGradient>
+    <radialGradient id="blush" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#f6e6df"/><stop offset="1" stop-color="#ddb7a9"/>
+    </radialGradient>
+    <radialGradient id="taupe" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#e9d9d2"/><stop offset="1" stop-color="#bfa196"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#e9d1c8" stop-opacity=".9"/><stop offset="1" stop-color="#e9d1c8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bg" x1="0" x2="1">
+      <stop offset="0" stop-color="#f7f8f9"/><stop offset=".5" stop-color="#fbf8f7"/><stop offset="1" stop-color="#f8f3f1"/>
+    </linearGradient>
+    <marker id="head" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7e8c9a"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="380" fill="url(#bg)"/>
+
+  <!-- potential energy surface contours -->
+  <g fill="none" stroke="#b3b9be" stroke-width="1.4" stroke-dasharray="6 7" opacity=".85">
+    <path d="M-20 40 C 300 60, 520 120, 640 170 S 900 260, 1620 250"/>
+    <path d="M-20 90 C 280 110, 480 150, 610 200 S 900 300, 1620 300"/>
+    <path d="M-20 150 C 250 160, 440 190, 580 235 S 900 340, 1620 350"/>
+    <path d="M-20 0 C 340 10, 600 80, 700 130 S 920 210, 1620 190"/>
+    <path d="M140 -20 C 420 40, 620 110, 760 190 S 1000 330, 1100 400"/>
+    <path d="M320 -20 C 560 40, 740 110, 860 200 S 1060 330, 1180 400"/>
+    <path d="M-20 230 C 220 230, 420 250, 560 290 S 760 380, 820 400"/>
+  </g>
+  <g fill="none" stroke="#d5bfb7" stroke-width="1.2" stroke-dasharray="3 6">
+    <ellipse cx="800" cy="200" rx="70" ry="42" transform="rotate(-18 800 200)"/>
+    <ellipse cx="800" cy="200" rx="120" ry="74" transform="rotate(-18 800 200)"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="20" fill="#b3b9be">
+    <text x="90" y="62">5</text><text x="340" y="128">3</text><text x="1240" y="244">1</text><text x="1060" y="316">0</text>
+  </g>
+
+  <!-- reaction path -->
+  <path d="M520 300 C 640 330, 760 300, 860 230" fill="none" stroke="#7e8c9a" stroke-width="5" stroke-linecap="round" marker-end="url(#head)" opacity=".75"/>
+
+  <!-- reactants: BC + A -->
+  <g stroke="#ffffff" stroke-width="3">
+    <circle cx="330" cy="170" r="74" fill="url(#taupe)"/>
+    <circle cx="245" cy="232" r="52" fill="url(#blush)"/>
+    <circle cx="470" cy="290" r="34" fill="url(#slate)"/>
+  </g>
+  <g stroke="#b3b9be" stroke-width="2" stroke-linecap="round" opacity=".8">
+    <path d="M520 292 h28"/><path d="M528 306 h22"/>
+  </g>
+
+  <!-- collision complex -->
+  <circle cx="800" cy="200" r="70" fill="url(#glow)"/>
+  <g stroke="#ffffff" stroke-width="2.5">
+    <circle cx="806" cy="186" r="28" fill="url(#taupe)"/>
+    <circle cx="784" cy="212" r="21" fill="url(#blush)"/>
+    <circle cx="820" cy="214" r="14" fill="url(#slate)"/>
+  </g>
+  <path d="M800 196 l5 10 11 1 -8 7 3 11 -10 -6 -10 6 3 -11 -8 -7 11 -1 z" fill="#f6e6df" stroke="#c99f91" stroke-width="1.5" transform="translate(4 2)"/>
+
+  <!-- products: AB + C -->
+  <g stroke="#ffffff" stroke-width="3">
+    <circle cx="1290" cy="110" r="74" fill="url(#taupe)"/>
+    <circle cx="1270" cy="198" r="52" fill="url(#slate)"/>
+    <circle cx="1060" cy="90" r="38" fill="url(#blush)"/>
+  </g>
+  <g stroke="#b3b9be" stroke-width="2" stroke-linecap="round" opacity=".8">
+    <path d="M1010 110 l-26 10"/><path d="M1006 92 l-30 4"/>
+    <path d="M1190 228 l-26 14"/><path d="M1200 246 l-22 14"/>
+  </g>
+
+  <!-- ultracold sparkle -->
+  <g fill="#b3b9be" opacity=".7">
+    <circle cx="1460" cy="300" r="3"/><circle cx="1500" cy="270" r="2"/><circle cx="1420" cy="330" r="2"/>
+    <circle cx="120" cy="320" r="2.5"/><circle cx="170" cy="345" r="2"/><circle cx="640" cy="70" r="2"/>
+  </g>
+</svg>
