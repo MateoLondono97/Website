@@ -1,4 +1,4 @@
-# Mateo Londoño · personal website
+# Mateo Londoño Castellanos · personal website
 
 Plain HTML and CSS, no build step. Open `index.html` in a browser to preview.
 
