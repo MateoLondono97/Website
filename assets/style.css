@@ -71,6 +71,12 @@ nav a:hover,nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(
 .pub-btn{margin-left:auto;border:1.5px solid var(--slate);color:var(--slate);font-weight:600;font-size:.85rem;letter-spacing:.06em;padding:.32rem 1rem;border-radius:6px}
 .pub-btn:hover{background:var(--slate);color:#fff;border-color:var(--slate)}
 
+.pub[hidden]{display:none}
+.pub-more-wrap{text-align:center;border-top:1px solid var(--line);padding-top:2rem}
+.pub-more{font:inherit;font-size:.9rem;letter-spacing:.04em;cursor:pointer;background:#faf6f4;border:1px solid var(--blush);color:var(--slate);padding:.55rem 1.4rem;border-radius:999px;transition:background .2s,color .2s}
+.pub-more:hover{background:var(--blush);color:var(--ink)}
+.pub-more[hidden]{display:none}
+
 main{padding-bottom:4rem}
 footer{border-top:1px solid var(--line);color:var(--mist);font-size:.85rem;padding:1.6rem 0;text-align:center}
 
