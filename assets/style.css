@@ -44,6 +44,33 @@ nav a:hover,nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(
 .contact-list li{display:grid;grid-template-columns:130px 1fr;padding:.9rem 0;border-bottom:1px solid var(--line)}
 .contact-list .k{color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.08em;padding-top:.15rem}
 
+.pubs{margin-top:3rem}
+.pub{display:grid;grid-template-columns:240px 1fr;gap:2.2rem;padding:2.2rem 0;border-top:1px solid var(--line)}
+.pub:first-of-type{border-top:0;padding-top:.6rem}
+.pub-fig{border:0;display:block;align-self:start;background:#fff;border-radius:6px;padding:.5rem;box-shadow:0 2px 14px rgba(126,140,154,.12);transition:box-shadow .2s}
+.pub-fig:hover{box-shadow:0 4px 20px rgba(126,140,154,.24)}
+.pub-fig img{display:block;width:100%;height:auto}
+.pub h3{margin:0 0 .6rem;font-size:1.45rem;font-weight:600}
+.pub h3 a{color:var(--ink);border-bottom:1px solid var(--blush)}
+.pub h3 a:hover{color:var(--slate);border-color:var(--slate)}
+.pub-authors{margin:0 0 .2rem;color:var(--ink);font-size:.95rem}
+.pub-authors .me{font-weight:600}
+.pub-venue{margin:0 0 .9rem;color:var(--muted);font-size:.92rem}
+.pub-venue span{color:var(--taupe);margin:0 .3rem}
+.pub-summary{margin:0 0 1rem}
+.pub-actions{display:flex;flex-wrap:wrap;align-items:flex-start;gap:.8rem}
+.pub-actions{flex-wrap:nowrap}
+.pub-actions details{flex:1 1 0;min-width:0}
+.pub-btn{flex:none}
+.pub-actions summary{display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;list-style:none;background:#faf6f4;border:1px solid var(--blush);color:var(--slate);font-size:.88rem;padding:.35rem .9rem;border-radius:6px;transition:background .2s,color .2s}
+.pub-actions summary::-webkit-details-marker{display:none}
+.pub-actions summary::after{content:"";width:.45rem;height:.45rem;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.pub-actions details[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+.pub-actions summary:hover{background:var(--blush);color:var(--ink)}
+.pub-actions details p{margin:.9rem 0 0;font-size:.93rem;line-height:1.65;color:var(--ink);border-left:3px solid var(--blush);padding-left:1rem}
+.pub-btn{margin-left:auto;border:1.5px solid var(--slate);color:var(--slate);font-weight:600;font-size:.85rem;letter-spacing:.06em;padding:.32rem 1rem;border-radius:6px}
+.pub-btn:hover{background:var(--slate);color:#fff;border-color:var(--slate)}
+
 main{padding-bottom:4rem}
 footer{border-top:1px solid var(--line);color:var(--mist);font-size:.85rem;padding:1.6rem 0;text-align:center}
 
@@ -55,4 +82,6 @@ footer{border-top:1px solid var(--line);color:var(--mist);font-size:.85rem;paddi
   nav{gap:1rem}
   h1{font-size:2.1rem}
   .contact-list li{grid-template-columns:1fr}
+  .pub{grid-template-columns:1fr;gap:1.2rem}
+  .pub-fig{max-width:360px}
 }
