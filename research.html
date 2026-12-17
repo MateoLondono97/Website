@@ -187,8 +187,29 @@
       </div>
     </div>
   </article>
+  <div class="pub-more-wrap"><button type="button" class="pub-more" hidden>See more publications</button></div>
   </section>
 </main>
+<script>
+(function(){
+  var FIRST=2, STEP=10;
+  var pubs=[].slice.call(document.querySelectorAll('#publications .pub'));
+  var btn=document.querySelector('#publications .pub-more');
+  var shown=Math.min(FIRST,pubs.length);
+  function render(){
+    pubs.forEach(function(p,i){p.hidden=i>=shown;});
+    var left=pubs.length-shown;
+    btn.hidden=left<=0;
+    btn.textContent='See more ('+Math.min(STEP,left)+')';
+  }
+  btn.addEventListener('click',function(){
+    var first=pubs[shown];
+    shown=Math.min(shown+STEP,pubs.length); render();
+    if(first){var a=first.querySelector('h3 a'); if(a) a.focus({preventScroll:true});}
+  });
+  render();
+})();
+</script>
 <footer>&copy; 2026 Mateo Londoño Castellanos</footer>
 </body>
 </html>
