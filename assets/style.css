@@ -77,6 +77,18 @@ nav a:hover,nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(
 .pub-more:hover{background:var(--blush);color:var(--ink)}
 .pub-more[hidden]{display:none}
 
+.cv-btn{display:inline-block;border:1.5px solid var(--slate);color:var(--slate);font-weight:600;font-size:.95rem;padding:.45rem 1.2rem;border-radius:6px;transition:background .2s,color .2s}
+.cv-btn:hover{background:var(--slate);color:#fff;border-color:var(--slate)}
+
+.talks{list-style:none;padding:0;margin:0}
+.talks li{display:grid;grid-template-columns:130px 1fr;gap:1.5rem;padding:1.3rem 0;border-top:1px solid var(--line)}
+.talks li:first-child{border-top:0;padding-top:.3rem}
+.talks h3{margin:0 0 .35rem;font-weight:600}
+.talk-date,.talk-kind{display:block}
+.talk-kind{color:var(--muted);font-size:.88rem;line-height:1.4}
+.talk-venue{margin:0;color:var(--muted);font-size:.95rem}
+.talk-venue span{color:var(--taupe);margin:0 .3rem}
+
 main{padding-bottom:4rem}
 footer{border-top:1px solid var(--line);color:var(--mist);font-size:.85rem;padding:1.6rem 0;text-align:center}
 
@@ -88,6 +100,8 @@ footer{border-top:1px solid var(--line);color:var(--mist);font-size:.85rem;paddi
   nav{gap:1rem}
   h1{font-size:2.1rem}
   .contact-list li{grid-template-columns:1fr}
+  .talks li{grid-template-columns:1fr;gap:.4rem}
+  .talk-meta{display:flex;gap:.8rem;align-items:baseline}
   .pub{grid-template-columns:1fr;gap:1.2rem}
   .pub-fig{max-width:360px}
 }
